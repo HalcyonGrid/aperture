@@ -1,3 +1,5 @@
+> **This repository has moved.** This C++ Aperture is retired: Aperture is now developed in the Halcyon repository (`HalcyonGrid/halcyon`, `src/Halcyon.Aperture`), as C# that began as f-stop. See [MOVED.md](MOVED.md).
+
 # Halcyon Aperture asset delivery server
 
 Aperture is a simple, not quite compliant, HTTP/1.1 server that sends asset data to viewer software connected to Halcyon-based grids.
